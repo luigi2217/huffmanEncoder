@@ -18,3 +18,9 @@ It was developed as part of the Data Structures coursework.
 
 - C/C++
 - Dev-C++
+
+## Project Structure
+
+- `codifica.cpp` — Huffman encoder
+- `decodifica.cpp` — Huffman decoder
+- `tadHuffman.h` — Huffman tree implementation
